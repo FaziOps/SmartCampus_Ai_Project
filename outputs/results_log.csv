@@ -1,0 +1,254 @@
+timestamp,request_id,user_id,role,request_type,modules_run,status,priority,authorization,assignment,route
+2026-11-25 10:09:04,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:09:07,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:09:14,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:09:14,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:09:14,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:09:15,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:09:15,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:09:15,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:09:15,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:09:15,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:09:15,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:16:49,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:16:52,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:17:00,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:17:00,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:17:00,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:17:00,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:17:00,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:17:00,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:17:00,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:17:00,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:17:00,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:19:18,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:19:22,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:19:29,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:19:29,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:19:29,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:19:29,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:19:29,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:19:29,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:19:29,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:19:30,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:19:30,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:22:46,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:22:50,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:22:57,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:22:57,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:22:57,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:22:57,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:22:57,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:22:57,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:22:57,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:22:57,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:22:57,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:25:06,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:25:10,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:25:17,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:25:17,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:25:17,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:25:17,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:25:17,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:25:17,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:25:17,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:25:17,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:25:17,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:50:27,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:50:30,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:50:37,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:50:37,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:50:37,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:50:37,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:50:37,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:50:37,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:50:37,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:50:37,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:50:37,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:53:49,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:53:53,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:54:00,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:54:00,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:54:00,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:54:00,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:54:00,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:54:00,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:54:00,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:54:00,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:54:00,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:55:31,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:55:35,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:55:42,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:55:42,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:55:42,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:55:42,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:55:42,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:55:42,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:55:42,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:55:42,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:55:42,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:55:43,REQ-0012,Ali,Student,Full_Service_Request,ANN > Logic > CSP,UNSCHEDULABLE,High,ALLOWED,,
+2026-11-25 10:56:35,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:56:39,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:56:45,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:56:45,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:56:45,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:56:45,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:56:45,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:56:46,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:56:46,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:56:46,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:56:46,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:56:47,REQ-0012,Ali,Student,Full_Service_Request,ANN > Logic > CSP,UNSCHEDULABLE,High,ALLOWED,,
+2026-11-25 10:57:21,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:57:21,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:57:21,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:57:21,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:57:21,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:57:21,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:57:21,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:57:21,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:57:21,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:57:52,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:57:56,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:58:03,REQ-0003,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 10:58:03,REQ-0004,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 10:58:03,REQ-0005,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 10:58:03,REQ-0006,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 10:58:03,REQ-0007,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 10:58:03,REQ-0008,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 10:58:03,REQ-0009,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 10:58:03,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 10:58:03,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 10:58:04,REQ-0012,Ali,Student,Full_Service_Request,ANN > Logic > CSP,UNSCHEDULABLE,High,ALLOWED,,
+2026-11-25 11:02:00,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 11:02:03,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 14:52:17,REQ-0001,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 20:22:32,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 20:24:43,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 20:36:28,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 20:57:31,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:04:44,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:04:44,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:04:44,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:04:44,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:04:44,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:04:44,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:04:44,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:04:44,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:04:44,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:04:44,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:08:12,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:08:12,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:08:12,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:08:12,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:08:12,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:08:12,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:08:12,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:08:12,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:08:12,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:08:12,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:09:06,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:09:06,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:09:06,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:09:06,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:09:06,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:09:06,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:09:06,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:09:06,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:09:06,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:09:06,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:09:34,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:09:34,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:09:34,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:09:34,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:09:34,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:09:34,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:09:34,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:09:34,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:09:34,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:09:34,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:10:05,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:10:05,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:10:05,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:10:05,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:10:05,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:10:05,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:10:05,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:10:05,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:10:05,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:10:05,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:10:43,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:10:43,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:10:43,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:10:43,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:10:43,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:10:43,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:10:43,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:10:43,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:10:43,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:10:43,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:11:16,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:11:16,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:11:16,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:11:16,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:11:16,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:11:16,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:11:16,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:11:16,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:11:16,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:11:16,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:11:39,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:11:39,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:11:39,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:11:39,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:11:39,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:11:39,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:11:39,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:11:39,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:11:39,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:11:39,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:12:06,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:12:06,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:12:06,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:12:06,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:12:06,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:12:06,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:12:06,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:12:06,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:12:06,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:12:06,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:13:23,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:13:23,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:13:23,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:13:23,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:13:23,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:13:23,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:13:23,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:13:23,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:13:23,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:13:23,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:14:01,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:14:01,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:14:01,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:14:01,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:14:01,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:14:01,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:14:01,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:14:01,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:14:01,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:14:01,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:15:30,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:15:33,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:17:56,REQ-0001,Ali,Student,Navigation_Only,Search,COMPLETED,,,,Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:17:56,REQ-0002,Sara,Student,Navigation_Only,Search,COMPLETED,,,,Hostel -> Cafeteria -> Science_Block -> Exam_Hall
+2026-11-25 21:17:56,REQ-0003,Ali,Student,Eligibility_Check,Logic,APPROVED,,ALLOWED,,
+2026-11-25 21:17:56,REQ-0004,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
+2026-11-25 21:17:56,REQ-0005,DrKhan,Instructor,Booking_or_Scheduling,Logic > CSP,APPROVED,,ALLOWED,14:00-15:30 in Seminar_Hall (Seminar_Room),
+2026-11-25 21:17:56,REQ-0006,Fatima,Student,Booking_or_Scheduling,Logic,REJECTED,,DENIED,,
+2026-11-25 21:17:56,REQ-0007,Fatima,Student,Urgent_Service_Request,ANN > Logic > Search,DISPATCHED,Urgent,ALLOWED,,Hostel -> Medical_Center
+2026-11-25 21:17:56,REQ-0008,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:17:56,-,Ali,Student,urgent,Preprocessing,INVALID,,,,
+2026-11-25 21:17:56,REQ-0010,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Science_Lab (Science_Block); 16:00-17:30 in Science_Lab (Science_Block),Main_Gate -> Parking -> Science_Block
+2026-11-25 21:19:22,REQ-0001,Ali,Student,Full_Service_Request,ANN > Logic > CSP > Search,APPROVED,High,ALLOWED,11:00-12:30 in Lab1 (AI_Lab); 16:00-17:30 in Lab1 (AI_Lab),Main_Gate -> Parking -> Science_Block -> AI_Lab
+2026-11-25 21:19:25,REQ-0002,Sara,Student,Eligibility_Check,Logic,REJECTED,,DENIED,,
